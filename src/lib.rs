@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-emoji-font-support: emoji font support component model.
 //!
 //! Real implementation: fonts, events, validation, deterministic storage.
