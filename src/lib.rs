@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-emoji-font-support — color emoji font detection.
 //!
 //! Scans fontconfig for emoji-capable fonts (Noto Color Emoji,
