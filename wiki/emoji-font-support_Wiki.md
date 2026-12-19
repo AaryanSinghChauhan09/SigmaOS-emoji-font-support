@@ -1,47 +1,32 @@
 # SigmaOS-emoji-font-support Component Wiki
 
-## Overview
-SigmaOS-emoji-font-support provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+Emoji Font Support
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-emoji-font-support Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-emoji-font-support Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-emoji-font-support Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-emoji-font-support APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-emoji-font-support extensions**: Use composition patterns for extensions
+## Component contract
 
-## Architecture
-SigmaOS-emoji-font-support follows a SigmaOS-emoji-font-support pattern:
-- **SigmaOS-emoji-font-support Core**: Provides SigmaOS-emoji-font-support support, SigmaOS-emoji-font-support management, and SigmaOS-emoji-font-support tracking
-- **Management**: Supports SigmaOS-emoji-font-support management, SigmaOS-emoji-font-support configuration, and SigmaOS-emoji-font-support lifecycle
-- **Tracking**: Supports SigmaOS-emoji-font-support status, SigmaOS-emoji-font-support tracking, and SigmaOS-emoji-font-support lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-emoji-font-support configurations or unsupported SigmaOS-emoji-font-support types
+- **Provides:** component
+- **Maturity:** Implemented
+- **Language:** rust
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-emoji-font-support by given configuration
-- Register a SigmaOS-emoji-font-support by given name
-- Get SigmaOS-emoji-font-support status and SigmaOS-emoji-font-support availability
-- Track SigmaOS-emoji-font-support management and SigmaOS-emoji-font-support tracking
-- Error types for SigmaOS-emoji-font-support failure scenarios or unsupported SigmaOS-emoji-font-support types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-emoji-font-support configuration
-2. **Act**: Execute the code under test (SigmaOS-emoji-font-support init, SigmaOS-emoji-font-support management)
-3. **Assert**: Verify the expected SigmaOS-emoji-font-support results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-emoji-font-support initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-emoji-font-support failure scenarios
-- Unit tests provided for SigmaOS-emoji-font-support management and configuration
-- Integration tests for full SigmaOS-emoji-font-support system with actual SigmaOS-emoji-font-support integration
+## Development & verification
 
-## TODO
-- Add support for additional SigmaOS-emoji-font-support types
-- Expand SigmaOS-emoji-font-support capabilities (SigmaOS-emoji-font-support features, SigmaOS-emoji-font-support configurations, SigmaOS-emoji-font-support tracking)
-- Add lifecycle features (SigmaOS-emoji-font-support tracking, SigmaOS-emoji-font-support lifecycle, SigmaOS-emoji-font-support propagation)
-- Create integration tests with actual SigmaOS-emoji-font-support systems and SigmaOS-emoji-font-support integration
-- Implement SigmaOS-emoji-font-support persistence and SigmaOS-emoji-font-support state management
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-emoji-font-support-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
+
+## See Also
+
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
