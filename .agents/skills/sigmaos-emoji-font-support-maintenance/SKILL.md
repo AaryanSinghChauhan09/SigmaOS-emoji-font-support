@@ -1,6 +1,6 @@
 ---
 name: sigmaos-emoji-font-support-maintenance
-description: Maintain SigmaOS-emoji-font-support (system): Emoji Font Support
+description: "Maintain SigmaOS-emoji-font-support (system): Emoji Font Support"
 ---
 
 # SigmaOS-emoji-font-support Maintenance & Parity Skill
