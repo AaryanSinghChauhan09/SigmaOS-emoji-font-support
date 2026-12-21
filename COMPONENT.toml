@@ -7,7 +7,7 @@ description = "Emoji Font Support"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-emoji-font-support"]
 depends_on = []
 
 [maturity]
