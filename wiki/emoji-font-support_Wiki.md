@@ -4,7 +4,7 @@ Emoji Font Support
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emoji-font-support`
 - **Maturity:** Implemented
 - **Language:** rust
 
