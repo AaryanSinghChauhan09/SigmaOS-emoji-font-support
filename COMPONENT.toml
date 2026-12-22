@@ -3,7 +3,7 @@ name = "SigmaOS-emoji-font-support"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Emoji Font Support"
+description = "Color emoji font detection."
 upstream = []
 
 [contract]

@@ -1,6 +1,6 @@
 # SigmaOS-emoji-font-support
 
-- **Description:** Emoji Font Support
+- **Description:** Color emoji font detection.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~236 non-empty LOC
 - **Tests:** `tests/` present

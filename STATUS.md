@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Emoji Font Support
+- **Description:** Color emoji font detection.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-emoji-font-support` · Version `0.1.0` · Kind `localization` · Category `Localization`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

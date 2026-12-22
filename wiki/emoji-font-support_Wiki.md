@@ -1,6 +1,6 @@
 # SigmaOS-emoji-font-support Component Wiki
 
-Emoji Font Support
+Color emoji font detection.
 
 ## Component contract
 

@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-emoji-font-support
-- **Description:** Emoji Font Support
+- **Description:** Color emoji font detection.
 - **Implementation:** Rust — 3 source file(s), ~246 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3
